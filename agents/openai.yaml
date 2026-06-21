@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 个人理财顾问"
+  short_description: "完整分析现金流、债务、保险、投资、收入增长与人生财务目标"
+  default_prompt: "使用 $personal-finance-advisor 为我进行一次完整财务体检并制定行动计划。"
